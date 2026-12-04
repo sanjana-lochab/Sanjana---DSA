@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/0695-max-area-of-island) |
 | [0704-binary-search](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/0733-flood-fill) |
+| [0875-koko-eating-bananas](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/0875-koko-eating-bananas) |
 | [0994-rotting-oranges](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Bracket Sequences
 |  |
