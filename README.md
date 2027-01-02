@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/0509-fibonacci-number) |
 | [2029-stone-game-ix](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/2029-stone-game-ix) |
+| [2527-find-xor-beauty-of-array](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/2527-find-xor-beauty-of-array) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3870-count-commas-in-range](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/3875-construct-uniform-parity-array-i) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2022-convert-1d-array-into-2d-array](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2029-stone-game-ix](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/2029-stone-game-ix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2527-find-xor-beauty-of-array](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/2527-find-xor-beauty-of-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/3483-unique-3-digit-even-numbers) |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/0268-missing-number) |
 | [1386-cinema-seat-allocation](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/1386-cinema-seat-allocation) |
+| [2527-find-xor-beauty-of-array](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/2527-find-xor-beauty-of-array) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/sanjana-lochab/Sanjana---DSA/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Greedy
 |  |
